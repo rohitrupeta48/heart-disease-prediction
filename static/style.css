@@ -1,0 +1,106 @@
+:root {
+  --ink: #172321;
+  --muted: #697774;
+  --accent: #276b60;
+  --accent-dark: #1d5149;
+  --surface: #ffffff;
+  --canvas: #f4f7f6;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 85% 10%, rgba(39, 107, 96, 0.09), transparent 28rem),
+    var(--canvas);
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.eyebrow {
+  color: var(--accent);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+h1 {
+  letter-spacing: -0.035em;
+}
+
+.assessment-card {
+  margin-top: 1.5rem;
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  background: var(--surface);
+  border: 1px solid rgba(23, 35, 33, 0.08);
+  border-radius: 1.25rem;
+  box-shadow: 0 18px 55px rgba(23, 35, 33, 0.07);
+}
+
+.form-label {
+  color: #32413e;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.form-control,
+.form-select,
+.input-group-text {
+  border-color: #dce4e2;
+}
+
+.form-control,
+.form-select {
+  min-height: 3rem;
+  border-radius: 0.65rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 0.2rem rgba(39, 107, 96, 0.12);
+}
+
+.input-group-text {
+  color: var(--muted);
+  background: #f7f9f8;
+  border-radius: 0 0.65rem 0.65rem 0;
+}
+
+.btn-primary {
+  --bs-btn-bg: var(--accent);
+  --bs-btn-border-color: var(--accent);
+  --bs-btn-hover-bg: var(--accent-dark);
+  --bs-btn-hover-border-color: var(--accent-dark);
+  --bs-btn-active-bg: var(--accent-dark);
+  --bs-btn-active-border-color: var(--accent-dark);
+  border-radius: 0.65rem;
+  font-weight: 600;
+}
+
+.result-card {
+  display: flex;
+  padding: 1.25rem 1.5rem;
+  border-radius: 1rem;
+  border-left: 4px solid;
+}
+
+.result-card.clear {
+  color: #195446;
+  background: #edf8f5;
+  border-left-color: #2d806f;
+}
+
+.result-card.risk {
+  color: #742f31;
+  background: #fff1f0;
+  border-left-color: #b65054;
+}
+
+.result-label {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
